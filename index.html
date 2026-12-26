@@ -4,13 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Audio Visualizer</title>
+    <link rel="stylesheet" href="./style.css">
     <script src="./script.js" defer></script>
 </head>
 <body>
-    <input type="file" id="file" accept="audio/*">
-    <audio id="audio" controls></audio>
+    <div id="input-div">
+        <input type="file" id="file" accept="audio/*">
+        <audio id="audio" controls></audio>
+    </div>
 
-    <canvas id="canvas" width="800" height="300"></canvas>
+    <!-- <canvas id="canvas" width="800" height="300"></canvas> -->
+    <canvas id="canvas"></canvas>
 
 </body>
 </html>
